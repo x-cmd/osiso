@@ -1,33 +1,52 @@
-homepage: https://gitee.com/organizations/static-build/projects
-license: MIT
-rely: []
+# 发行版索引 —— 由 scripts/build-catalog.mjs 从 src/**.yml 生成。
+# 不要手改:改 src/ 下的 YAML,然后重新生成。
 
-gh_url: https://raw.githubusercontent.com/static-build/jq/main/bin
-gc_url: https://gitee.com/static-build/jq/raw/main/bin
-url:
-  _: "%{gh_url}/%{zipname}"
-  cn: "%{gc_url}/%{zipname}"
-
-xbin: jq.%{os}.%{arch}%{bin_suffix}
-
-rule:
-  /*:
-    version: stable
-
-  stable/*:
-    version: 1.6-dirty
-
-  latest/*:
-    version: 1.6-dirty
-
-  "*/linux/arm64":
-    zipname:    jq.linux.arm64.7z
-  "*/darwin/arm64":
-    zipname:    jq.darwin.arm64.7z
-  "*/linux/x64":
-    zipname:    jq.linux.x64.7z
-  "*/darwin/x64":
-    zipname:    jq.darwin.x64.7z
-  "*/win/x64":
-    zipname:    jq.win.x64.exe.7z
-    bin_suffix: .exe
+distros:
+  debian:
+    name: {"en":"Debian 13 (Trixie)","cn":"Debian 13 (Trixie)","ja":"Debian 13 (Trixie)"}
+    homepage: https://www.debian.org/
+    releases:
+      - id: debian-13
+        release: "13"
+        files: 3
+        cn-source: tuna
+  fedora:
+    name: {"en":"Fedora 45 Workstation","cn":"Fedora 45 Workstation","ja":"Fedora 45 Workstation"}
+    homepage: https://fedoraproject.org/
+    releases:
+      - id: fedora-45
+        release: "45"
+        files: 1
+        cn-source: tuna
+  freebsd:
+    name: {"en":"FreeBSD 15.1","cn":"FreeBSD 15.1","ja":"FreeBSD 15.1"}
+    homepage: https://www.freebsd.org/
+    releases:
+      - id: freebsd-15
+        release: "15.1"
+        files: 4
+        cn-source: ustc
+  openbsd:
+    name: {"en":"OpenBSD 8.0","cn":"OpenBSD 8.0","ja":"OpenBSD 8.0"}
+    homepage: https://www.openbsd.org/
+    releases:
+      - id: openbsd-8
+        release: "8.0"
+        files: 2
+        cn-source: tuna
+  ubuntu:
+    name: {"en":"Ubuntu 20.04 LTS (Focal Fossa)","cn":"Ubuntu 20.04 LTS (Focal Fossa)","ja":"Ubuntu 20.04 LTS (Focal Fossa)"}
+    homepage: https://ubuntu.com/
+    releases:
+      - id: ubuntu-20.04
+        release: "20.04"
+        files: 2
+        cn-source: tuna
+      - id: ubuntu-22.04
+        release: "22.04"
+        files: 3
+        cn-source: tuna
+      - id: ubuntu-24.04
+        release: "24.04"
+        files: 4
+        cn-source: tuna

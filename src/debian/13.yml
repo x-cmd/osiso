@@ -1,0 +1,79 @@
+id: debian-13
+distro: debian
+release: "13"
+name:
+  en: Debian 13 (Trixie)
+  cn: Debian 13 (Trixie)
+  ja: Debian 13 (Trixie)
+codename: trixie
+released: "2025-08-09"
+eol: "2028-06-30"
+homepage: https://www.debian.org/
+arch:
+  - amd64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: Debian CD image archive
+      cn: Debian CD 镜像归档
+      ja: Debian CD イメージアーカイブ
+    base: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/
+    note: current 指向当前稳定版;该版本转入 archive/ 后,此处需要同步更新
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/
+    note: 与官方同一棵树;TUNA 不镜像 Debian 的 archive/ 目录
+
+files:
+  - id: netinst-amd64
+    name:
+      en: Network installer (smallest)
+      cn: 网络安装器（最小）
+      ja: ネットワークインストーラー（最小）
+    version: "13.8.0"
+    arch:
+      - amd64
+    path: debian-13.8.0-amd64-netinst.iso
+    size: 794820608
+    sha256: 3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e
+    carried-by:
+      - official
+      - tuna
+
+  - id: edu-amd64
+    name:
+      en: Education desktop
+      cn: 教育版桌面
+      ja: エデュケーション版デスクトップ
+    version: "13.8.0"
+    arch:
+      - amd64
+    path: debian-edu-13.8.0-amd64-netinst.iso
+    size: 804257792
+    sha256: b8b776f7bf1445b87c349556b2a98993a6cc69ecf8f14ec7ec8f6b775150c27c
+    carried-by:
+      - official
+      - tuna
+
+  - id: mac-amd64
+    name:
+      en: macOS installer
+      cn: macOS 安装镜像
+      ja: macOS インストーラー
+    version: "13.8.0"
+    arch:
+      - amd64
+    path: debian-mac-13.8.0-amd64-netinst.iso
+    size: 796917760
+    sha256: b573e209d707a82c19124a16832dd839d478160ce5fdfe0ca0fe1986ea154c03
+    carried-by:
+      - official
+      - tuna

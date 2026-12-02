@@ -1,0 +1,65 @@
+id: ubuntu-20.04
+distro: ubuntu
+release: "20.04"
+name:
+  en: Ubuntu 20.04 LTS (Focal Fossa)
+  cn: Ubuntu 20.04 LTS (Focal Fossa)
+  ja: Ubuntu 20.04 LTS (Focal Fossa)
+codename: focal
+released: "2020-04-23"
+eol: "2025-04-30"
+homepage: https://ubuntu.com/
+arch:
+  - amd64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: Ubuntu official releases
+      cn: Ubuntu 官方发布
+      ja: Ubuntu 公式リリース
+    base: https://releases.ubuntu.com/%{release}/
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/
+    note: 与官方共用同一份 SHA256SUMS,校验和通用
+
+files:
+  - id: desktop-amd64
+    name:
+      en: Desktop image
+      cn: 桌面版镜像
+      ja: デスクトップ版 ISO
+    version: "20.04.6"
+    arch:
+      - amd64
+    path: ubuntu-20.04.6-desktop-amd64.iso
+    size: 4351463424
+    sha256: 510ce77afcb9537f198bc7daa0e5b503b6e67aaed68146943c231baeaab94df1
+    carried-by:
+      - official
+      - tuna
+
+  - id: live-server-amd64
+    name:
+      en: Server image (live installer)
+      cn: 服务器版镜像（在线安装程序）
+      ja: サーバー版イメージ（ライブインストーラー）
+    version: "20.04.6"
+    arch:
+      - amd64
+    path: ubuntu-20.04.6-live-server-amd64.iso
+    size: 1487339520
+    sha256: b8f31413336b9393ad5d8ef0282717b2ab19f007df2e9ed5196c13d8f9153c8b
+    carried-by:
+      - official
+      - tuna
+
+note: 20.04 的标准维护已于 2025-04 结束,现由 Ubuntu 商业 ESM 继续支持。老机器仍常用它。

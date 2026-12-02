@@ -1,0 +1,62 @@
+id: openbsd-8
+distro: openbsd
+release: "8.0"
+name:
+  en: OpenBSD 8.0
+  cn: OpenBSD 8.0
+  ja: OpenBSD 8.0
+homepage: https://www.openbsd.org/
+arch:
+  - amd64
+  - arm64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: OpenBSD official CDN
+      cn: OpenBSD 官方 CDN
+      ja: OpenBSD 公式 CDN
+    base: https://cdn.openbsd.org/pub/OpenBSD/%{release}/
+    bases:
+      arm64: https://cdn.openbsd.org/pub/OpenBSD/%{release}/
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/%{release}/
+
+files:
+  - id: install-amd64
+    name:
+      en: Install image
+      cn: 安装镜像
+      ja: インストールイメージ
+    version: "8.0"
+    arch:
+      - amd64
+    path: amd64/install80.iso
+    size: 832565248
+    sha256: bc85d747c6ee4354d14fbfeee38087500386a2e9d86fa7b5ab13d840d902aa33
+    carried-by:
+      - official
+      - tuna
+
+  - id: cd-amd64
+    name:
+      en: CD image (bootable, no installer)
+      cn: CD 镜像（可引导，不含安装程序）
+      ja: CD イメージ（ブート可能・インストーラなし）
+    version: "8.0"
+    arch:
+      - amd64
+    path: amd64/cd80.iso
+    size: 12034048
+    sha256: f52aac4a19d1bb4a12712b4f169d0cfc41408a03f3a444d2e0e89886d2a2af51
+    carried-by:
+      - official
+      - tuna

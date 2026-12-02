@@ -1,0 +1,46 @@
+id: fedora-45
+distro: fedora
+release: "45"
+name:
+  en: Fedora 45 Workstation
+  cn: Fedora 45 Workstation
+  ja: Fedora 45 Workstation
+homepage: https://fedoraproject.org/
+arch:
+  - x86_64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: Fedora official download
+      cn: Fedora 官方下载
+      ja: Fedora 公式ダウンロード
+    base: https://dl.fedoraproject.org/pub/fedora/linux/releases/%{release}/Workstation/x86_64/iso/
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/%{release}/Workstation/x86_64/iso/
+
+files:
+  - id: workstation-live
+    name:
+      en: Workstation live image
+      cn: Workstation 在线安装镜像
+      ja: Workstation ライブイメージ
+    version: "45-1.4"
+    arch:
+      - x86_64
+    path: Fedora-Workstation-Live-45-1.4.x86_64.iso
+    size: 2925092864
+    sha256: 68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb
+    carried-by:
+      - official
+      - tuna
+
+note: Fedora 的镜像文件名带构建号(如 45-1.4),每次重新构建都会换文件名与校验和。

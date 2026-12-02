@@ -1,0 +1,96 @@
+id: ubuntu-24.04
+distro: ubuntu
+release: "24.04"
+name:
+  en: Ubuntu 24.04 LTS (Noble Numbat)
+  cn: Ubuntu 24.04 LTS (Noble Numbat)
+  ja: Ubuntu 24.04 LTS (Noble Numbat)
+codename: noble
+released: "2024-04-25"
+eol: "2029-04-25"
+homepage: https://ubuntu.com/
+arch:
+  - amd64
+  - arm64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: Ubuntu official releases
+      cn: Ubuntu 官方发布
+      ja: Ubuntu 公式リリース
+    base: https://releases.ubuntu.com/%{release}/
+    bases:
+      arm64: https://cdimage.ubuntu.com/releases/%{release}/release/
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/
+    note: 与官方共用同一份 SHA256SUMS,校验和通用
+
+files:
+  - id: desktop-amd64
+    name:
+      en: Desktop image
+      cn: 桌面版镜像
+      ja: デスクトップ版 ISO
+    version: "24.04.5.1"
+    arch:
+      - amd64
+    path: ubuntu-24.04.5.1-desktop-amd64.iso
+    size: 6250332160
+    sha256: 4da4a0c9035da8e68a59a838674f403f0a54472c78a83b4fb7f78d03588f85a7
+    carried-by:
+      - official
+      - tuna
+
+  - id: live-server-amd64
+    name:
+      en: Server image (live installer)
+      cn: 服务器版镜像（在线安装程序）
+      ja: サーバー版イメージ（ライブインストーラー）
+    version: "24.04.5"
+    arch:
+      - amd64
+    path: ubuntu-24.04.5-live-server-amd64.iso
+    size: 4080486400
+    sha256: 97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8
+    carried-by:
+      - official
+      - tuna
+
+  - id: desktop-arm64
+    name:
+      en: Desktop image (ARM64)
+      cn: 桌面版镜像（ARM64）
+      ja: デスクトップ版 ISO（ARM64）
+    version: "24.04.5"
+    arch:
+      - arm64
+    path: ubuntu-24.04.5-desktop-arm64.iso
+    size: 3967463424
+    sha256: 2be09ca883921bff6d8e6b0bfbafd13e32436553b7086f33bce3a4c5bad8bd14
+    carried-by:
+      - official
+    note: TUNA 未镜像 Ubuntu 的 arm64 镜像(它们只在 cdimage.ubuntu.com 上)
+
+  - id: live-server-arm64
+    name:
+      en: Server image (live installer, ARM64)
+      cn: 服务器版镜像（在线安装程序，ARM64）
+      ja: サーバー版イメージ（ライブインストーラー、ARM64）
+    version: "24.04.5"
+    arch:
+      - arm64
+    path: ubuntu-24.04.5-live-server-arm64.iso
+    size: 3825512448
+    sha256: f12484464c7d4d73e2167e0a7dbda1e669f8fae9bcf778dc0944937034b320cb
+    carried-by:
+      - official
+    note: TUNA 未镜像 Ubuntu 的 arm64 镜像

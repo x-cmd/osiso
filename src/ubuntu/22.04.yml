@@ -1,0 +1,81 @@
+id: ubuntu-22.04
+distro: ubuntu
+release: "22.04"
+name:
+  en: Ubuntu 22.04 LTS (Jammy Jellyfish)
+  cn: Ubuntu 22.04 LTS (Jammy Jellyfish)
+  ja: Ubuntu 22.04 LTS (Jammy Jellyfish)
+codename: jammy
+released: "2022-04-21"
+eol: "2027-04-30"
+homepage: https://ubuntu.com/
+arch:
+  - amd64
+  - arm64
+default: official
+cn-default: tuna
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: Ubuntu official releases
+      cn: Ubuntu 官方发布
+      ja: Ubuntu 公式リリース
+    base: https://releases.ubuntu.com/%{release}/
+    bases:
+      arm64: https://cdimage.ubuntu.com/releases/%{release}/release/
+  - id: tuna
+    region: cn
+    name:
+      en: TUNA — Tsinghua University Open Source Mirror
+      cn: 清华大学 TUNA 开源镜像站
+      ja: TUNA（清華大学オープンソースミラー）
+    base: https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/
+    note: 与官方共用同一份 SHA256SUMS,校验和通用
+
+files:
+  - id: desktop-amd64
+    name:
+      en: Desktop image
+      cn: 桌面版镜像
+      ja: デスクトップ版 ISO
+    version: "22.04.5"
+    arch:
+      - amd64
+    path: ubuntu-22.04.5-desktop-amd64.iso
+    size: 4762707968
+    sha256: bfd1cee02bc4f35db939e69b934ba49a39a378797ce9aee20f6e3e3e728fefbf
+    carried-by:
+      - official
+      - tuna
+
+  - id: live-server-amd64
+    name:
+      en: Server image (live installer)
+      cn: 服务器版镜像（在线安装程序）
+      ja: サーバー版イメージ（ライブインストーラー）
+    version: "22.04.5"
+    arch:
+      - amd64
+    path: ubuntu-22.04.5-live-server-amd64.iso
+    size: 2136926208
+    sha256: 9bc6028870aef3f74f4e16b900008179e78b130e6b0b9a140635434a46aa98b0
+    carried-by:
+      - official
+      - tuna
+
+  - id: live-server-arm64
+    name:
+      en: Server image (live installer, ARM64)
+      cn: 服务器版镜像（在线安装程序，ARM64）
+      ja: サーバー版イメージ（ライブインストーラー、ARM64）
+    version: "22.04.5"
+    arch:
+      - arm64
+    path: ubuntu-22.04.5-live-server-arm64.iso
+    size: 2061889536
+    sha256: eafec62cfe760c30cac43f446463e628fada468c2de2f14e0e2bc27295187505
+    carried-by:
+      - official
+    note: TUNA 未镜像 Ubuntu 的 arm64 镜像

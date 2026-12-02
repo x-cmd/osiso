@@ -1,0 +1,92 @@
+id: freebsd-15
+distro: freebsd
+release: "15.1"
+name:
+  en: FreeBSD 15.1
+  cn: FreeBSD 15.1
+  ja: FreeBSD 15.1
+homepage: https://www.freebsd.org/
+arch:
+  - amd64
+default: official
+cn-default: ustc
+
+sources:
+  - id: official
+    region: global
+    name:
+      en: FreeBSD official releases
+      cn: FreeBSD 官方发布
+      ja: FreeBSD 公式リリース
+    base: https://download.freebsd.org/releases/ISO-IMAGES/%{release}/
+  - id: ustc
+    region: cn
+    name:
+      en: USTC — University of Science and Technology of China
+      cn: 中国科学技术大学开源软件镜像站
+      ja: 中国科学技術大学オープンソースミラー
+    base: https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/%{release}/
+    note: TUNA 未镜像 FreeBSD;阿里云、南京大学、华为云亦有同一路径
+
+files:
+  - id: dvd1-amd64
+    name:
+      en: DVD image (full documentation and sources)
+      cn: DVD 镜像（含完整文档与源码）
+      ja: DVD イメージ（ドキュメント・ソース付き）
+    version: "15.1-RELEASE"
+    arch:
+      - amd64
+    path: FreeBSD-15.1-RELEASE-amd64-dvd1.iso
+    size: 4605024256
+    sha256: 027504262c65e096d78bd345d74905a8a7216bbb3c6155d55634ae8328f76c5d
+    carried-by:
+      - official
+      - ustc
+
+  - id: disc1-amd64
+    name:
+      en: Disc image
+      cn: Disc 镜像
+      ja: Disc イメージ
+    version: "15.1-RELEASE"
+    arch:
+      - amd64
+    path: FreeBSD-15.1-RELEASE-amd64-disc1.iso
+    size: 1352255488
+    sha256: fa27646f05a1440fd26ffbb85e06a50bc86e128242a4e9cb7bb3ea76e1aa5fd9
+    carried-by:
+      - official
+      - ustc
+
+  - id: bootonly-amd64
+    name:
+      en: Boot-only image (smallest, network install)
+      cn: 纯引导镜像（最小，网络安装）
+      ja: ブート専用イメージ（最小・ネットワークインストール）
+    version: "15.1-RELEASE"
+    arch:
+      - amd64
+    path: FreeBSD-15.1-RELEASE-amd64-bootonly.iso
+    size: 546666496
+    sha256: 3e74120a59512cefc35840443bdd05087c8a010a27cf8a6fbb4f7450824f092e
+    carried-by:
+      - official
+      - ustc
+
+  - id: memstick-amd64
+    name:
+      en: Memory stick image (writes a USB stick directly)
+      cn: 内存棒镜像（直接写入 U 盘）
+      ja: メモリースティックイメージ（USB を直接書き込む）
+    version: "15.1-RELEASE"
+    arch:
+      - amd64
+    path: FreeBSD-15.1-RELEASE-amd64-memstick.img
+    size: 1552601600
+    sha256: 26c6d5de1156e7a99df920d047578b504c4899865d91b1156b1de1a0c5239eae
+    carried-by:
+      - official
+      - ustc
+
+note: 15.2 在 2026-12 时仍处于 RC 阶段,尚未发布正式镜像,故收录 15.1。

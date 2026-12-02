@@ -1,0 +1,18 @@
+{
+  "name": "osiso-catalog",
+  "version": "0.1.0",
+  "private": false,
+  "description": "osiso — the catalog of distribution images: releases, architectures, files, checksums and mirrors (with China-region mirrors).",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-catalog.mjs",
+    "check": "node scripts/check.mjs",
+    "check:online": "node scripts/check.mjs --online",
+    "sync": "node scripts/sync.mjs",
+    "test": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.5.0"
+  }
+}

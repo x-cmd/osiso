@@ -1,0 +1,790 @@
+{
+  "generated_by": "scripts/build-catalog.mjs",
+  "releases": [
+    {
+      "id": "debian-13",
+      "distro": "debian",
+      "release": "13",
+      "name": {
+        "en": "Debian 13 (Trixie)",
+        "cn": "Debian 13 (Trixie)",
+        "ja": "Debian 13 (Trixie)"
+      },
+      "codename": "trixie",
+      "released": "2025-08-09",
+      "eol": "2028-06-30",
+      "homepage": "https://www.debian.org/",
+      "arch": [
+        "amd64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "Debian CD image archive",
+            "cn": "Debian CD 镜像归档",
+            "ja": "Debian CD イメージアーカイブ"
+          },
+          "base": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/",
+          "note": "current 指向当前稳定版;该版本转入 archive/ 后,此处需要同步更新"
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/",
+          "note": "与官方同一棵树;TUNA 不镜像 Debian 的 archive/ 目录"
+        }
+      ],
+      "files": [
+        {
+          "id": "netinst-amd64",
+          "name": {
+            "en": "Network installer (smallest)",
+            "cn": "网络安装器（最小）",
+            "ja": "ネットワークインストーラー（最小）"
+          },
+          "version": "13.8.0",
+          "arch": [
+            "amd64"
+          ],
+          "path": "debian-13.8.0-amd64-netinst.iso",
+          "size": 794820608,
+          "sha256": "3770c7a54890f7574a68a8b402e553806a81d6bccfb379554caad3a9a857931e",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+        },
+        {
+          "id": "edu-amd64",
+          "name": {
+            "en": "Education desktop",
+            "cn": "教育版桌面",
+            "ja": "エデュケーション版デスクトップ"
+          },
+          "version": "13.8.0",
+          "arch": [
+            "amd64"
+          ],
+          "path": "debian-edu-13.8.0-amd64-netinst.iso",
+          "size": 804257792,
+          "sha256": "b8b776f7bf1445b87c349556b2a98993a6cc69ecf8f14ec7ec8f6b775150c27c",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+        },
+        {
+          "id": "mac-amd64",
+          "name": {
+            "en": "macOS installer",
+            "cn": "macOS 安装镜像",
+            "ja": "macOS インストーラー"
+          },
+          "version": "13.8.0",
+          "arch": [
+            "amd64"
+          ],
+          "path": "debian-mac-13.8.0-amd64-netinst.iso",
+          "size": 796917760,
+          "sha256": "b573e209d707a82c19124a16832dd839d478160ce5fdfe0ca0fe1986ea154c03",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+        }
+      ]
+    },
+    {
+      "id": "fedora-45",
+      "distro": "fedora",
+      "release": "45",
+      "name": {
+        "en": "Fedora 45 Workstation",
+        "cn": "Fedora 45 Workstation",
+        "ja": "Fedora 45 Workstation"
+      },
+      "homepage": "https://fedoraproject.org/",
+      "arch": [
+        "x86_64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "note": "Fedora 的镜像文件名带构建号(如 45-1.4),每次重新构建都会换文件名与校验和。",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "Fedora official download",
+            "cn": "Fedora 官方下载",
+            "ja": "Fedora 公式ダウンロード"
+          },
+          "base": "https://dl.fedoraproject.org/pub/fedora/linux/releases/%{release}/Workstation/x86_64/iso/"
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/%{release}/Workstation/x86_64/iso/"
+        }
+      ],
+      "files": [
+        {
+          "id": "workstation-live",
+          "name": {
+            "en": "Workstation live image",
+            "cn": "Workstation 在线安装镜像",
+            "ja": "Workstation ライブイメージ"
+          },
+          "version": "45-1.4",
+          "arch": [
+            "x86_64"
+          ],
+          "path": "Fedora-Workstation-Live-45-1.4.x86_64.iso",
+          "size": 2925092864,
+          "sha256": "68338c6bfe4f0d64151f2e47efe9f44a8855ad05b460e56b844fb3fa2c9a3beb",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/fedora/releases/45/Workstation/x86_64/iso/Fedora-Workstation-Live-45-1.4.x86_64.iso"
+        }
+      ]
+    },
+    {
+      "id": "freebsd-15",
+      "distro": "freebsd",
+      "release": "15.1",
+      "name": {
+        "en": "FreeBSD 15.1",
+        "cn": "FreeBSD 15.1",
+        "ja": "FreeBSD 15.1"
+      },
+      "homepage": "https://www.freebsd.org/",
+      "arch": [
+        "amd64"
+      ],
+      "default": "official",
+      "cn-default": "ustc",
+      "note": "15.2 在 2026-12 时仍处于 RC 阶段,尚未发布正式镜像,故收录 15.1。",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "FreeBSD official releases",
+            "cn": "FreeBSD 官方发布",
+            "ja": "FreeBSD 公式リリース"
+          },
+          "base": "https://download.freebsd.org/releases/ISO-IMAGES/%{release}/"
+        },
+        {
+          "id": "ustc",
+          "region": "cn",
+          "name": {
+            "en": "USTC — University of Science and Technology of China",
+            "cn": "中国科学技术大学开源软件镜像站",
+            "ja": "中国科学技術大学オープンソースミラー"
+          },
+          "base": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/%{release}/",
+          "note": "TUNA 未镜像 FreeBSD;阿里云、南京大学、华为云亦有同一路径"
+        }
+      ],
+      "files": [
+        {
+          "id": "dvd1-amd64",
+          "name": {
+            "en": "DVD image (full documentation and sources)",
+            "cn": "DVD 镜像（含完整文档与源码）",
+            "ja": "DVD イメージ（ドキュメント・ソース付き）"
+          },
+          "version": "15.1-RELEASE",
+          "arch": [
+            "amd64"
+          ],
+          "path": "FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+          "size": 4605024256,
+          "sha256": "027504262c65e096d78bd345d74905a8a7216bbb3c6155d55634ae8328f76c5d",
+          "carried-by": [
+            "official",
+            "ustc"
+          ],
+          "urls": {
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          },
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+        },
+        {
+          "id": "disc1-amd64",
+          "name": {
+            "en": "Disc image",
+            "cn": "Disc 镜像",
+            "ja": "Disc イメージ"
+          },
+          "version": "15.1-RELEASE",
+          "arch": [
+            "amd64"
+          ],
+          "path": "FreeBSD-15.1-RELEASE-amd64-disc1.iso",
+          "size": 1352255488,
+          "sha256": "fa27646f05a1440fd26ffbb85e06a50bc86e128242a4e9cb7bb3ea76e1aa5fd9",
+          "carried-by": [
+            "official",
+            "ustc"
+          ],
+          "urls": {
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          },
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+        },
+        {
+          "id": "bootonly-amd64",
+          "name": {
+            "en": "Boot-only image (smallest, network install)",
+            "cn": "纯引导镜像（最小，网络安装）",
+            "ja": "ブート専用イメージ（最小・ネットワークインストール）"
+          },
+          "version": "15.1-RELEASE",
+          "arch": [
+            "amd64"
+          ],
+          "path": "FreeBSD-15.1-RELEASE-amd64-bootonly.iso",
+          "size": 546666496,
+          "sha256": "3e74120a59512cefc35840443bdd05087c8a010a27cf8a6fbb4f7450824f092e",
+          "carried-by": [
+            "official",
+            "ustc"
+          ],
+          "urls": {
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          },
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+        },
+        {
+          "id": "memstick-amd64",
+          "name": {
+            "en": "Memory stick image (writes a USB stick directly)",
+            "cn": "内存棒镜像（直接写入 U 盘）",
+            "ja": "メモリースティックイメージ（USB を直接書き込む）"
+          },
+          "version": "15.1-RELEASE",
+          "arch": [
+            "amd64"
+          ],
+          "path": "FreeBSD-15.1-RELEASE-amd64-memstick.img",
+          "size": 1552601600,
+          "sha256": "26c6d5de1156e7a99df920d047578b504c4899865d91b1156b1de1a0c5239eae",
+          "carried-by": [
+            "official",
+            "ustc"
+          ],
+          "urls": {
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          },
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+        }
+      ]
+    },
+    {
+      "id": "openbsd-8",
+      "distro": "openbsd",
+      "release": "8.0",
+      "name": {
+        "en": "OpenBSD 8.0",
+        "cn": "OpenBSD 8.0",
+        "ja": "OpenBSD 8.0"
+      },
+      "homepage": "https://www.openbsd.org/",
+      "arch": [
+        "amd64",
+        "arm64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "OpenBSD official CDN",
+            "cn": "OpenBSD 官方 CDN",
+            "ja": "OpenBSD 公式 CDN"
+          },
+          "base": "https://cdn.openbsd.org/pub/OpenBSD/%{release}/",
+          "bases": {
+            "arm64": "https://cdn.openbsd.org/pub/OpenBSD/%{release}/"
+          }
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/%{release}/"
+        }
+      ],
+      "files": [
+        {
+          "id": "install-amd64",
+          "name": {
+            "en": "Install image",
+            "cn": "安装镜像",
+            "ja": "インストールイメージ"
+          },
+          "version": "8.0",
+          "arch": [
+            "amd64"
+          ],
+          "path": "amd64/install80.iso",
+          "size": 832565248,
+          "sha256": "bc85d747c6ee4354d14fbfeee38087500386a2e9d86fa7b5ab13d840d902aa33",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://cdn.openbsd.org/pub/OpenBSD/8.0/amd64/install80.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+        },
+        {
+          "id": "cd-amd64",
+          "name": {
+            "en": "CD image (bootable, no installer)",
+            "cn": "CD 镜像（可引导，不含安装程序）",
+            "ja": "CD イメージ（ブート可能・インストーラなし）"
+          },
+          "version": "8.0",
+          "arch": [
+            "amd64"
+          ],
+          "path": "amd64/cd80.iso",
+          "size": 12034048,
+          "sha256": "f52aac4a19d1bb4a12712b4f169d0cfc41408a03f3a444d2e0e89886d2a2af51",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://cdn.openbsd.org/pub/OpenBSD/8.0/amd64/install80.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+        }
+      ]
+    },
+    {
+      "id": "ubuntu-20.04",
+      "distro": "ubuntu",
+      "release": "20.04",
+      "name": {
+        "en": "Ubuntu 20.04 LTS (Focal Fossa)",
+        "cn": "Ubuntu 20.04 LTS (Focal Fossa)",
+        "ja": "Ubuntu 20.04 LTS (Focal Fossa)"
+      },
+      "codename": "focal",
+      "released": "2020-04-23",
+      "eol": "2025-04-30",
+      "homepage": "https://ubuntu.com/",
+      "arch": [
+        "amd64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "note": "20.04 的标准维护已于 2025-04 结束,现由 Ubuntu 商业 ESM 继续支持。老机器仍常用它。",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "Ubuntu official releases",
+            "cn": "Ubuntu 官方发布",
+            "ja": "Ubuntu 公式リリース"
+          },
+          "base": "https://releases.ubuntu.com/%{release}/"
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/",
+          "note": "与官方共用同一份 SHA256SUMS,校验和通用"
+        }
+      ],
+      "files": [
+        {
+          "id": "desktop-amd64",
+          "name": {
+            "en": "Desktop image",
+            "cn": "桌面版镜像",
+            "ja": "デスクトップ版 ISO"
+          },
+          "version": "20.04.6",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-20.04.6-desktop-amd64.iso",
+          "size": 4351463424,
+          "sha256": "510ce77afcb9537f198bc7daa0e5b503b6e67aaed68146943c231baeaab94df1",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/20.04/ubuntu-20.04.6-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+        },
+        {
+          "id": "live-server-amd64",
+          "name": {
+            "en": "Server image (live installer)",
+            "cn": "服务器版镜像（在线安装程序）",
+            "ja": "サーバー版イメージ（ライブインストーラー）"
+          },
+          "version": "20.04.6",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-20.04.6-live-server-amd64.iso",
+          "size": 1487339520,
+          "sha256": "b8f31413336b9393ad5d8ef0282717b2ab19f007df2e9ed5196c13d8f9153c8b",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/20.04/ubuntu-20.04.6-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+        }
+      ]
+    },
+    {
+      "id": "ubuntu-22.04",
+      "distro": "ubuntu",
+      "release": "22.04",
+      "name": {
+        "en": "Ubuntu 22.04 LTS (Jammy Jellyfish)",
+        "cn": "Ubuntu 22.04 LTS (Jammy Jellyfish)",
+        "ja": "Ubuntu 22.04 LTS (Jammy Jellyfish)"
+      },
+      "codename": "jammy",
+      "released": "2022-04-21",
+      "eol": "2027-04-30",
+      "homepage": "https://ubuntu.com/",
+      "arch": [
+        "amd64",
+        "arm64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "Ubuntu official releases",
+            "cn": "Ubuntu 官方发布",
+            "ja": "Ubuntu 公式リリース"
+          },
+          "base": "https://releases.ubuntu.com/%{release}/",
+          "bases": {
+            "arm64": "https://cdimage.ubuntu.com/releases/%{release}/release/"
+          }
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/",
+          "note": "与官方共用同一份 SHA256SUMS,校验和通用"
+        }
+      ],
+      "files": [
+        {
+          "id": "desktop-amd64",
+          "name": {
+            "en": "Desktop image",
+            "cn": "桌面版镜像",
+            "ja": "デスクトップ版 ISO"
+          },
+          "version": "22.04.5",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-22.04.5-desktop-amd64.iso",
+          "size": 4762707968,
+          "sha256": "bfd1cee02bc4f35db939e69b934ba49a39a378797ce9aee20f6e3e3e728fefbf",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+        },
+        {
+          "id": "live-server-amd64",
+          "name": {
+            "en": "Server image (live installer)",
+            "cn": "服务器版镜像（在线安装程序）",
+            "ja": "サーバー版イメージ（ライブインストーラー）"
+          },
+          "version": "22.04.5",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-22.04.5-live-server-amd64.iso",
+          "size": 2136926208,
+          "sha256": "9bc6028870aef3f74f4e16b900008179e78b130e6b0b9a140635434a46aa98b0",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+        },
+        {
+          "id": "live-server-arm64",
+          "name": {
+            "en": "Server image (live installer, ARM64)",
+            "cn": "服务器版镜像（在线安装程序，ARM64）",
+            "ja": "サーバー版イメージ（ライブインストーラー、ARM64）"
+          },
+          "version": "22.04.5",
+          "arch": [
+            "arm64"
+          ],
+          "path": "ubuntu-22.04.5-live-server-arm64.iso",
+          "size": 2061889536,
+          "sha256": "eafec62cfe760c30cac43f446463e628fada468c2de2f14e0e2bc27295187505",
+          "carried-by": [
+            "official"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+        }
+      ]
+    },
+    {
+      "id": "ubuntu-24.04",
+      "distro": "ubuntu",
+      "release": "24.04",
+      "name": {
+        "en": "Ubuntu 24.04 LTS (Noble Numbat)",
+        "cn": "Ubuntu 24.04 LTS (Noble Numbat)",
+        "ja": "Ubuntu 24.04 LTS (Noble Numbat)"
+      },
+      "codename": "noble",
+      "released": "2024-04-25",
+      "eol": "2029-04-25",
+      "homepage": "https://ubuntu.com/",
+      "arch": [
+        "amd64",
+        "arm64"
+      ],
+      "default": "official",
+      "cn-default": "tuna",
+      "sources": [
+        {
+          "id": "official",
+          "region": "global",
+          "name": {
+            "en": "Ubuntu official releases",
+            "cn": "Ubuntu 官方发布",
+            "ja": "Ubuntu 公式リリース"
+          },
+          "base": "https://releases.ubuntu.com/%{release}/",
+          "bases": {
+            "arm64": "https://cdimage.ubuntu.com/releases/%{release}/release/"
+          }
+        },
+        {
+          "id": "tuna",
+          "region": "cn",
+          "name": {
+            "en": "TUNA — Tsinghua University Open Source Mirror",
+            "cn": "清华大学 TUNA 开源镜像站",
+            "ja": "TUNA（清華大学オープンソースミラー）"
+          },
+          "base": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/%{release}/",
+          "note": "与官方共用同一份 SHA256SUMS,校验和通用"
+        }
+      ],
+      "files": [
+        {
+          "id": "desktop-amd64",
+          "name": {
+            "en": "Desktop image",
+            "cn": "桌面版镜像",
+            "ja": "デスクトップ版 ISO"
+          },
+          "version": "24.04.5.1",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-24.04.5.1-desktop-amd64.iso",
+          "size": 6250332160,
+          "sha256": "4da4a0c9035da8e68a59a838674f403f0a54472c78a83b4fb7f78d03588f85a7",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+        },
+        {
+          "id": "live-server-amd64",
+          "name": {
+            "en": "Server image (live installer)",
+            "cn": "服务器版镜像（在线安装程序）",
+            "ja": "サーバー版イメージ（ライブインストーラー）"
+          },
+          "version": "24.04.5",
+          "arch": [
+            "amd64"
+          ],
+          "path": "ubuntu-24.04.5-live-server-amd64.iso",
+          "size": 4080486400,
+          "sha256": "97f3d7ffb032c3eb3b23d2c8be9cc76e60c2c1f2c0146ba5ba9fe01cafae0fd8",
+          "carried-by": [
+            "official",
+            "tuna"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+        },
+        {
+          "id": "desktop-arm64",
+          "name": {
+            "en": "Desktop image (ARM64)",
+            "cn": "桌面版镜像（ARM64）",
+            "ja": "デスクトップ版 ISO（ARM64）"
+          },
+          "version": "24.04.5",
+          "arch": [
+            "arm64"
+          ],
+          "path": "ubuntu-24.04.5-desktop-arm64.iso",
+          "size": 3967463424,
+          "sha256": "2be09ca883921bff6d8e6b0bfbafd13e32436553b7086f33bce3a4c5bad8bd14",
+          "carried-by": [
+            "official"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+        },
+        {
+          "id": "live-server-arm64",
+          "name": {
+            "en": "Server image (live installer, ARM64)",
+            "cn": "服务器版镜像（在线安装程序，ARM64）",
+            "ja": "サーバー版イメージ（ライブインストーラー、ARM64）"
+          },
+          "version": "24.04.5",
+          "arch": [
+            "arm64"
+          ],
+          "path": "ubuntu-24.04.5-live-server-arm64.iso",
+          "size": 3825512448,
+          "sha256": "f12484464c7d4d73e2167e0a7dbda1e669f8fae9bcf778dc0944937034b320cb",
+          "carried-by": [
+            "official"
+          ],
+          "urls": {
+            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          },
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+        }
+      ]
+    }
+  ]
+}
