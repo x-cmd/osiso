@@ -1,9 +1,62 @@
 // 各发行版的上游校验和清单。
 // 规矩：校验和只从这里来。手打的一律不信。
 
+import { request as httpRequest } from 'node:http'
+import { request as httpsRequest } from 'node:https'
 import { expand } from './lib.mjs'
 
 const UA = 'osiso-catalog/1.0 (+https://x-cmd.com/osiso)'
+
+/**
+ * 用 node:http 拿响应,不用 fetch。
+ *
+ * fetch(undici)的**连接超时只有 10 秒**,到国外站点上经常连不上 ——
+ * 实测 dl.fedoraproject.org 用 curl 秒回 200,fetch 却 CONNECT_TIMEOUT。
+ * core http 的超时能自己定,重定向也能跟。
+ */
+function rawRequest(url, { method = 'GET', timeout = 90_000, redirects = 5 } = {}) {
+  return new Promise((resolve, reject) => {
+    const doOne = (u, left) => {
+      const mod = u.startsWith('http:') ? httpRequest : httpsRequest
+      const req = mod(u, { method, headers: { 'user-agent': UA }, timeout }, (res) => {
+        const status = res.statusCode || 0
+        const loc = res.headers.location
+        if (status >= 300 && status < 400 && loc && left > 0) {
+          res.resume()
+          doOne(new URL(loc, u).toString(), left - 1)
+          return
+        }
+        const chunks = []
+        res.on('data', (c) => chunks.push(c))
+        res.on('end', () => resolve({
+          status,
+          headers: res.headers,
+          body: Buffer.concat(chunks).toString('utf8'),
+        }))
+      })
+      req.on('timeout', () => req.destroy(new Error(`超时 ${url}`)))
+      req.on('error', reject)
+      req.end()
+    }
+    doOne(url, redirects)
+  })
+}
+
+/** 拿文本;失败重试三次 —— 国外站点偶尔连不上。 */
+async function fetchText(url, tries = 3) {
+  let last = null
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await rawRequest(url)
+      if (r.status < 200 || r.status >= 300) throw new Error(`${r.status} ${url}`)
+      return r.body
+    } catch (e) {
+      last = e
+      await new Promise((r) => setTimeout(r, 1500 * (i + 1)))
+    }
+  }
+  throw last
+}
 
 /** 把源里的 base 模板展开成真实 URL */
 function baseOf(release, id) {
@@ -13,9 +66,7 @@ function baseOf(release, id) {
 }
 
 async function text(url) {
-  const res = await fetch(url, { headers: { 'user-agent': UA } })
-  if (!res.ok) throw new Error(`${res.status} ${url}`)
-  return res.text()
+  return fetchText(url)
 }
 
 /** 解析 `<sha256> *<file>` (Ubuntu 风格) 与 `<sha256>  <file>` (Debian 风格) */
@@ -85,8 +136,8 @@ export const MANIFESTS = {
 
 /** 文件大小：HEAD 一下 */
 export async function remoteSize(url) {
-  const res = await fetch(url, { method: 'HEAD', headers: { 'user-agent': UA } })
-  if (!res.ok) throw new Error(`${res.status} ${url}`)
-  const len = res.headers.get('content-length')
+  const r = await rawRequest(url, { method: 'HEAD' })
+  if (r.status < 200 || r.status >= 300) throw new Error(`${r.status} ${url}`)
+  const len = r.headers['content-length']
   return len ? Number(len) : null
 }
