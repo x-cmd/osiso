@@ -88,11 +88,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-edu-13.8.0-amd64-netinst.iso"
         },
         {
           "id": "mac-amd64",
@@ -113,11 +113,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+            "official": "https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-13.8.0-amd64-netinst.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/debian-cd/current/amd64/iso-cd/debian-mac-13.8.0-amd64-netinst.iso"
         }
       ]
     },
@@ -271,11 +271,11 @@
             "ustc"
           ],
           "urls": {
-            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso"
           },
-          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso"
         },
         {
           "id": "bootonly-amd64",
@@ -296,11 +296,11 @@
             "ustc"
           ],
           "urls": {
-            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso"
           },
-          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso"
         },
         {
           "id": "memstick-amd64",
@@ -321,11 +321,11 @@
             "ustc"
           ],
           "urls": {
-            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+            "official": "https://download.freebsd.org/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img",
+            "ustc": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img"
           },
-          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso",
-          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso"
+          "url": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img",
+          "url-cn": "https://mirrors.ustc.edu.cn/freebsd/releases/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-memstick.img"
         }
       ]
     },
@@ -415,11 +415,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://cdn.openbsd.org/pub/OpenBSD/8.0/amd64/install80.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+            "official": "https://cdn.openbsd.org/pub/OpenBSD/8.0/amd64/cd80.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/cd80.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/install80.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/cd80.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/OpenBSD/8.0/amd64/cd80.iso"
         }
       ]
     },
@@ -510,11 +510,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/20.04/ubuntu-20.04.6-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+            "official": "https://releases.ubuntu.com/20.04/ubuntu-20.04.6-live-server-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-live-server-amd64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-desktop-amd64.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-live-server-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/20.04/ubuntu-20.04.6-live-server-amd64.iso"
         }
       ]
     },
@@ -608,11 +608,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-live-server-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-live-server-amd64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-live-server-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-live-server-amd64.iso"
         },
         {
           "id": "live-server-arm64",
@@ -632,11 +632,10 @@
             "official"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/22.04/ubuntu-22.04.5-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+            "official": "https://cdimage.ubuntu.com/releases/22.04/release/ubuntu-22.04.5-live-server-arm64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-desktop-amd64.iso"
+          "url": "https://cdimage.ubuntu.com/releases/22.04/release/ubuntu-22.04.5-live-server-arm64.iso",
+          "url-cn": null
         }
       ]
     },
@@ -730,11 +729,11 @@
             "tuna"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5-live-server-amd64.iso",
+            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5-live-server-amd64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5-live-server-amd64.iso",
+          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5-live-server-amd64.iso"
         },
         {
           "id": "desktop-arm64",
@@ -754,11 +753,10 @@
             "official"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+            "official": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04.5-desktop-arm64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          "url": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04.5-desktop-arm64.iso",
+          "url-cn": null
         },
         {
           "id": "live-server-arm64",
@@ -778,11 +776,10 @@
             "official"
           ],
           "urls": {
-            "official": "https://releases.ubuntu.com/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-            "tuna": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+            "official": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04.5-live-server-arm64.iso"
           },
-          "url": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso",
-          "url-cn": "https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/24.04/ubuntu-24.04.5.1-desktop-amd64.iso"
+          "url": "https://cdimage.ubuntu.com/releases/24.04/release/ubuntu-24.04.5-live-server-arm64.iso",
+          "url-cn": null
         }
       ]
     }

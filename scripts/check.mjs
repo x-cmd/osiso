@@ -6,7 +6,7 @@
 
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { ROOT, loadAll, resolve, defaultSource } from './lib.mjs'
+import { ROOT, loadAll, resolve, defaultSource, fileUrl } from './lib.mjs'
 import { MANIFESTS, remoteSize } from './manifests.mjs'
 
 const online = process.argv.includes('--online')
@@ -87,6 +87,22 @@ for (const r of releases) {
     if (carried) {
       for (const sid of carried) {
         if (!sourceIds.has(sid)) fail(`${where}: 文件 ${f.id} 的 carried-by 指向了不存在的源 (${sid})`)
+      }
+    }
+  }
+
+  // ---- URL 必须逐文件算对 ----
+  //
+  // 同一个发行版里每个文件的 path 不同,URL 也就不同。
+  // 生成器曾经把首个文件的 URL 套给了整个发行版 —— 这条就是防它再犯。
+  for (const f of r.files || []) {
+    const carried = f['carried-by'] || (r.sources || []).map((s) => s.id)
+    for (const sid of carried) {
+      const source = (r.sources || []).find((s) => s.id === sid)
+      if (!source) continue
+      const want = fileUrl(source, f, r)
+      if (!want.endsWith('/' + f.path)) {
+        fail(`${where}: 文件 ${f.id} 在源 ${sid} 上的 URL 应以 /${f.path} 结尾,算出来是 ${want}`)
       }
     }
   }

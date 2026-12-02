@@ -4,7 +4,7 @@
 
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { ROOT, loadAll, resolve, fileUrl, defaultSource } from './lib.mjs'
+import { ROOT, loadAll, fileUrl } from './lib.mjs'
 
 const releases = loadAll()
 
@@ -14,12 +14,17 @@ const catalog = {
   // 不要手改这个文件 —— 它由 src/**.yml 生成
   releases: releases.map((r) => {
     const files = (r.files || []).map((f) => {
-      const perSource = {}
-      for (const { source, url } of resolve(r)) {
-        if (perSource[source.id]) continue
-        perSource[source.id] = url
-      }
+      // **每个文件单独算 URL** —— 不能整个发行版算一次就套用:
+      // 同一发行版里每个文件的 path 不同,URL 也就不同。
+      // (曾经在这儿算错 —— 只算了第一个文件的 URL 就套给全发行版,
+      //  结果除首个文件外全部指向首个文件的地址。)
       const carried = f['carried-by'] || (r.sources || []).map((s) => s.id)
+      const perSource = {}
+      for (const sid of carried) {
+        const source = (r.sources || []).find((s) => s.id === sid)
+        if (!source) continue
+        perSource[sid] = fileUrl(source, f, r)
+      }
       return {
         id: f.id,
         name: f.name,
